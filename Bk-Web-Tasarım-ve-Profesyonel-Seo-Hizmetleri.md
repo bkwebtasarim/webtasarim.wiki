@@ -18,4 +18,6 @@ Kolay Yönetim Paneli
 
 Size öze hizmetler için sizlere kolaylıkla yönetim yapabileceğiniz özel yönetim paneli sunuyoruz.
 
-Blog adresimizden güncel yazım teknolojik makalelerimizi takip edebilirsiniz.
+Blog adresimizden güncel yazım teknolojik makalelerimizi takip edebilirsiniz. 
+
+[http://www.bkwebtasarim.com/blog/](http://www.bkwebtasarim.com/blog/)
