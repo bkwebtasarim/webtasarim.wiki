@@ -1,6 +1,6 @@
 Vintage Halılar ve Patchwork İmalat Süreci - https://www.vefilpatchwork.com
 
-[# Patchwork Halı](https://www.vefilpatchwork.com)  
+[Patchwork Halı](https://www.vefilpatchwork.com)  
 
 Anadolu’ dan toplanan muhtelif yöre halıları aşağıda belirtilen çeşitli temizlik ve boyama işlemlerinden sonra ikinci veya belki üçüncü dördüncü hayatlarını yaşamak ve kullanılacak ortamda renk vurgusu ile dekorasyon bütünlüğü sağlamak üzere, siz değerli müşterilerimizin görüşlerinize sunulmaktadır.
 Çevre bilincine sahip, geri dönüşüm felsefesine yürekten inanmış ekibimizle, memleketimizi dolaşarak bu olguya katkı sağlayan halı toplayıcı arkadaşlarımızla ve yıkama-temizleme ve bakım işlerini yapan dostlarımızla size sağlıklı, estetik ürünler sunmaya devam ediyoruz.
